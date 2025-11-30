@@ -1,0 +1,38 @@
+
+ÖZET RAPOR
+================================================================================
+
+1. VERİ SETİ BİLGİLERİ:
+   - Orijinal Satır Sayısı: 113,390
+   - Temizlenmiş Satır Sayısı: 113,390
+   - Sütun Sayısı: 38
+   - Silinen Duplicate Satır: 0
+
+2. EKSİK VERİ:
+   - Eksik veri içeren sütun sayısı: 0
+   - Toplam eksik hücre: 226,780
+
+3. OUTLIER TESPİTİ:
+   IQR Metodu:
+   - Toplam 14 sütunda outlier tespit edildi
+   
+   Z-Score Metodu (threshold=3):
+   - Toplam 14 sütunda outlier tespit edildi
+   
+   Rolling Window:
+   - Toplam 16 sütunda outlier tespit edildi
+
+4. CONSISTENCY:
+   - Tespit edilen tutarsızlık sayısı: 1
+
+5. COĞRAFİ ANALİZ:
+   - Benzersiz müşteri eyaleti: 27
+   - Benzersiz satıcı eyaleti: 22
+
+6. OLUŞTURULAN GÖRSELLER:
+   - cleaning_outputs/ klasöründe 8 adet görsel oluşturuldu
+   
+7. TEMİZLENMİŞ VERİ:
+   - cleaned_data.csv olarak kaydedilecek
+
+================================================================================
