@@ -604,10 +604,16 @@ df['days_since_start'] = (df['order_purchase_timestamp'] -
 df['trend_normalized'] = df['days_since_start'] / df['days_since_start'].max()
 
 # Week-over-week growth
-df['wow_growth'] = (df['order_count_rolling_mean_7d'] - df['order_count_lag7']) / (df['order_count_lag7'] + 0.01)
+if 'order_count_lag7' in df.columns and 'order_count_rolling_mean_7d' in df.columns:
+    df['wow_growth'] = (df['order_count_rolling_mean_7d'] - df['order_count_lag7']) / (df['order_count_lag7'] + 0.01)
+else:
+    df['wow_growth'] = 0
 
 # Month-over-month growth
-df['mom_growth'] = (df['order_count_rolling_mean_30d'] - df['order_count_lag30']) / (df['order_count_lag30'] + 0.01)
+if 'order_count_lag30' in df.columns and 'order_count_rolling_mean_30d' in df.columns:
+    df['mom_growth'] = (df['order_count_rolling_mean_30d'] - df['order_count_lag30']) / (df['order_count_lag30'] + 0.01)
+else:
+    df['mom_growth'] = 0
 
 # Volatility (coefficient of variation)
 df['order_volatility_7d'] = df['order_count_rolling_std_7d'] / (df['order_count_rolling_mean_7d'] + 0.01)
