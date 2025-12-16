@@ -404,10 +404,14 @@ axes[1, 1].set_ylabel('Müşteri Sayısı')
 axes[1, 1].set_title('Müşteri Yaşam Süresi Dağılımı', fontweight='bold', fontsize=12)
 
 # 6. RFM Segment dağılımı (basit)
-customer_analysis['rfm_score'] = (
-    pd.qcut(customer_analysis['order_count'], q=3, labels=['1', '2', '3']).astype(str) +
-    pd.qcut(customer_analysis['total_spent'], q=3, labels=['1', '2', '3']).astype(str)
-)
+try:
+    customer_analysis['rfm_score'] = (
+        pd.qcut(customer_analysis['order_count'], q=3, labels=['1', '2', '3'], duplicates='drop').astype(str) +
+        pd.qcut(customer_analysis['total_spent'], q=3, labels=['1', '2', '3'], duplicates='drop').astype(str)
+    )
+except:
+    # Eğer qcut başarısız olursa, basit kategorilere ayır
+    customer_analysis['rfm_score'] = 'Standard'
 
 rfm_counts = customer_analysis['rfm_score'].value_counts().head(10)
 axes[1, 2].barh(range(len(rfm_counts)), rfm_counts.values, color='teal', alpha=0.8)
