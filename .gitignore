@@ -86,3 +86,7 @@ advanced_case/final_demand_forecasting_dataset.csv
 # Environment files
 *.env
 *.env.*
+-e 
+# Environment files
+*.env
+*.env.*
