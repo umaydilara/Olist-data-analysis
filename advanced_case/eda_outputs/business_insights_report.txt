@@ -1,0 +1,77 @@
+
+====================================================================================================
+                          BUSINESS INSIGHTS & RECOMMENDATIONS
+====================================================================================================
+
+📊 DATASET ÖZET:
+----------------------------------------------------------------------------------------------------
+• Toplam Sipariş: 113,390
+• Benzersiz Müşteri: 92,081
+• Analiz Dönemi: 695 gün
+• Toplam Gelir: R$ 19,530,503.34
+
+🔍 ÖNEMLİ BULGULAR:
+----------------------------------------------------------------------------------------------------
+
+1️⃣ MÜŞTERİ DAVRANIŞI:
+   • Tekrarlayan müşteri oranı: 15.0%
+   • Bu oran düşük - müşteri sadakat programları gerekli
+   • Ortalama müşteri başına sipariş: 1.23
+   • Müşteri yaşam boyu değeri artırma fırsatı var
+
+2️⃣ COĞRAFİK ANALİZ:
+   • São Paulo toplam siparişlerin %42.2'ini oluşturuyor
+   • İlk 3 eyalet (SP, RJ, MG) toplam gelirin %62.6'ini sağlıyor
+   • Diğer eyaletlerde büyüme potansiyeli yüksek
+
+3️⃣ ÜRÜN ANALİZİ:
+   • En popüler kategori: cama_mesa_banho
+   • Uzun kuyruk etkisi var - niş kategorilerde fırsat
+   • Ürün fotoğraf ve açıklama kalitesi satışları etkiliyor
+
+4️⃣ TESLİMAT PERFORMANSI:
+   • Zamanında teslimat oranı: 92.7%
+   • Ortalama teslimat süresi: 12.0 gün
+   • Gecikme ortalama: -11.5 gün
+   • Teslimat performansı müşteri memnuniyetini doğrudan etkiliyor
+
+5️⃣ FİYATLANDIRMA:
+   • Navlun maliyeti ortalama ürün fiyatının %23.2'i
+   • Yüksek navlun oranı bazı bölgelerde satışları olumsuz etkiliyor
+   • Ücretsiz kargo eşiği optimize edilebilir
+
+💡 STRATEJİK ÖNERİLER:
+----------------------------------------------------------------------------------------------------
+
+🎯 MÜŞTERİ SADAKATİ:
+   ✓ Sadakat programı başlat (tekrar alışveriş teşviki)
+   ✓ Kişiselleştirilmiş ürün önerileri
+   ✓ İkinci siparişte özel indirim kampanyaları
+
+📦 LOJİSTİK OPTİMİZASYONU:
+   ✓ Uzak eyaletlerde yerel depo ortaklıkları
+   ✓ Teslimat süresi garantisi ile premium servis seçeneği
+   ✓ Navlun maliyeti düşük ürünlerde agresif pazarlama
+
+🛍️ ÜRÜN VE SATIŞ:
+   ✓ Düşük performanslı kategorileri yeniden değerlendir
+   ✓ Cross-selling ve upselling stratejileri
+   ✓ Popüler kategorilerde stok optimizasyonu
+
+💳 ÖDEME VE FİYATLANDIRMA:
+   ✓ Esnek taksit seçenekleri (özellikle yüksek değerli ürünler için)
+   ✓ Dinamik fiyatlandırma stratejisi
+   ✓ Bölgesel fiyatlandırma optimizasyonu
+
+📱 DİJİTAL PAZARLAMA:
+   ✓ SP, RJ, MG dışındaki eyaletlerde pazarlama yatırımı artır
+   ✓ Hafta içi öğleden sonra sipariş oranı yüksek - bu saatlerde kampanya
+   ✓ Mobil uygulama kullanımını teşvik et
+
+====================================================================================================
+                                 EDA TAMAMLANDI
+====================================================================================================
+
+📁 Oluşturulan Görseller: eda_outputs/ klasöründe
+📄 Bu rapor: eda_outputs/business_insights_report.txt
+
