@@ -1,0 +1,62 @@
+{
+  "Holiday Features": [
+    "is_holiday",
+    "is_carnival_period",
+    "is_easter_period",
+    "is_holiday_season"
+  ],
+  "Shopping Events": [
+    "is_black_friday_week",
+    "is_christmas_shopping",
+    "is_mothers_day_period",
+    "is_high_shopping_season"
+  ],
+  "Transportation Delays": [
+    "delivery_delay_days",
+    "has_delay",
+    "is_significantly_delayed",
+    "approval_delay_hours",
+    "carrier_handoff_days",
+    "last_mile_delivery_days"
+  ],
+  "Customer Behavior": [
+    "is_new_customer",
+    "is_returning_customer",
+    "is_loyal_customer",
+    "is_vip_customer",
+    "recency_days",
+    "frequency",
+    "monetary"
+  ],
+  "Seller Performance": [
+    "is_top_seller",
+    "is_reliable_seller",
+    "seller_performance_score",
+    "seller_delay_rate"
+  ],
+  "Geographic": [
+    "same_state_delivery",
+    "is_remote_delivery",
+    "distance_category",
+    "sp_to_sp"
+  ],
+  "Product Market": [
+    "is_popular_category",
+    "is_premium_product",
+    "is_competitively_priced",
+    "has_high_freight",
+    "product_value_score"
+  ],
+  "Payment": [
+    "uses_installments",
+    "has_discount",
+    "discount_percentage",
+    "is_high_value_order"
+  ],
+  "Time-based": [
+    "orders_last_week",
+    "orders_last_month",
+    "wow_order_change_pct",
+    "is_increasing_trend"
+  ]
+}
