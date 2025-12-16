@@ -724,22 +724,18 @@ print(f"✓ 8 talep tahmini özel feature'ı oluşturuldu")
 # ============================================================================
 print("\n[BONUS] Kategorik Feature Encoding...")
 
-# Label Encoding için kategorik sütunlar
+# Label Encoding için kategorik sütunlar (sklearn olmadan)
 categorical_cols = ['season', 'delivery_speed', 'installment_category', 
                     'price_category', 'payment_category', 'size_category',
                     'weight_category', 'customer_segment', 'customer_region',
                     'seller_region', 'delivery_route']
 
-from sklearn.preprocessing import LabelEncoder
-
-label_encoders = {}
+# Pandas factorize kullan (sklearn gerektirmez)
 for col in categorical_cols:
     if col in df.columns:
-        le = LabelEncoder()
-        df[f'{col}_encoded'] = le.fit_transform(df[col].astype(str))
-        label_encoders[col] = le
+        df[f'{col}_encoded'] = pd.factorize(df[col].astype(str))[0]
 
-print(f"✓ {len(categorical_cols)} kategorik değişken encode edildi")
+print(f"✓ {len([col for col in categorical_cols if col in df.columns])} kategorik değişken encode edildi")
 
 # ============================================================================
 # FEATURE ÖZET ve KAYDETME
