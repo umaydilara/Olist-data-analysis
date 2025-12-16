@@ -506,6 +506,7 @@ print(f"✓ {len(lag_periods) * 3} lag feature oluşturuldu")
 
 # Merge back to main dataframe
 df['purchase_date'] = pd.to_datetime(df['purchase_date'])
+daily_agg['purchase_date'] = pd.to_datetime(daily_agg['purchase_date'])
 df = df.merge(daily_agg, on='purchase_date', how='left')
 
 feature_list.extend(['lag_features'] * (len(lag_periods) * 3))
