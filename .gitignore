@@ -82,3 +82,7 @@ advanced_case/final_dataset_with_features.csv
 advanced_case/final_dataset_all_features.csv
 advanced_case/dataset_meaningful_features.csv
 advanced_case/final_demand_forecasting_dataset.csv
+-e 
+# Environment files
+*.env
+*.env.*
